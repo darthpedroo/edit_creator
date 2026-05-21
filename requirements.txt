@@ -1,0 +1,13 @@
+ffmpeg-python
+yt_dlp
+black
+python-dotenv
+requests
+google-genai
+fastmcp
+langchain
+langchain-community
+langchain-ollama
+langchain-openai
+langchain-google-genai
+langchain-mcp-adapters

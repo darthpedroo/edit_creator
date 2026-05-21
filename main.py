@@ -40,31 +40,26 @@ agent = create_agent(
     response_format=ResponseFormat
 )
 
-#request = input("¿Que querés crear?\n")
-#response = agent.invoke(
-#    {
-#        "messages": [
-#            {
-#                "role": "user",
-#                "content": request,
-#            }
-#        ]
-#    },
-#)
-#
-#audio_query = response["structured_response"].audio_query
-#video_query = response["structured_response"].video_query
-#
-#print(audio_query)
-#print(video_query)
-#input("maria")
+request = input("¿Que querés crear?\n")
+response = agent.invoke(
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": request,
+            }
+        ]
+    },
+)
 
-audio_query="Britney Spears Oops I Did It Again official audio clean track"
-video_query="Tom Platz raw footage gym workout intense training"
+audio_query = response["structured_response"].audio_query
+video_query = response["structured_response"].video_query
+
+print(audio_query)
+print(video_query)
 
 audio_path = video_downlaoder.download_video(audio_query, "mp3", "./assets")
 video_path =video_downlaoder.download_video(video_query, "mp4", "./assets")
-
 
 print(video_path)
 print(audio_path)
